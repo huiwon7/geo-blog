@@ -1,0 +1,20 @@
+# 생성형 엔진 최적화(GEO) 연재
+
+> 글로벌 학술·실증 데이터와 한국 디지털 마케팅 시장(네이버·구글·AI) 실무 통합본. 글 송희, 2026년 12월 24일 개정판.
+
+## 연재
+
+- [1회 검색 패러다임의 대전환: 전통적 SEO에서 한국형 ‘듀얼 트랙’ GEO 시대로](https://huiwon7.github.io/geo-blog/posts/01/): AI 요약이 뜨면 구글 검색의 웹 링크 클릭률은 15%에서 8%로 떨어진다. 글로벌 생성형 AI와 네이버 AI 브리핑이 공존하는 한국의 ‘듀얼 트랙’ 시장에서 SEO가 GEO로 바뀌는 이유를 정리한다.
+- [2회 AI는 어떻게 답을 만드는가? RAG 파이프라인, 패시지 최적화, 그리고 네이버 Yeti](https://huiwon7.github.io/geo-blog/posts/02/): AI 검색은 페이지가 아니라 문단 하나를 인용한다. RAG 4단계 파이프라인, 발췌하기 쉬운 Answer-First 문단 구조, AI 크롤러와 네이버 Yeti 기술 점검을 다룬다.
+- [3회 키워드 스터핑의 종말과 증거 중심(Evidence-Based) 콘텐츠 전략](https://huiwon7.github.io/geo-blog/posts/03/): 키워드 반복은 GEO 실험에서 노출을 떨어뜨린 유일한 기법이었다. 전문가 인용문·통계·출처로 쓰는 증거 중심 콘텐츠와 Before/After 예시를 소개한다.
+- [4회 AI 엔진이 인식하는 브랜드: Entity(개체)와 국내외 웹·UGC 생태계](https://huiwon7.github.io/geo-blog/posts/04/): ChatGPT는 제3자 매체를 93.5% 인용하고 네이버 AI 브리핑은 자사 UGC를 약 70% 인용한다. AI가 브랜드를 개체(Entity)로 인식하는 방식과 국내외 생태계 대응법.
+- [5회 Zero-Click 시대의 핵심 자산: 브랜드 권위(Brand Authority)와 검색량](https://huiwon7.github.io/geo-blog/posts/05/): 알고리즘 업데이트를 견딘 사이트는 브랜드 권위가 높았다. Moz 분석, 디지털 브랜드 4대 기둥, ADVoost Max·쇼핑 광고 시대의 구조화 데이터와 전환 추적.
+- [6회 사용자의 검색 여정을 끝내는 콘텐츠: Satisfied Click과 국내 성과 측정](https://huiwon7.github.io/geo-blog/posts/06/): 검색 여정을 끝내는 ‘만족스러운 클릭’과 Google Navboost, 그리고 구글 서치 콘솔·네이버 인용수·GA4로 짜는 한국형 AI 검색 성과 측정 체계.
+- [7회 로컬 브랜드와 실세계 신호: 스마트플레이스·리뷰·오프라인 경험의 AI 연결](https://huiwon7.github.io/geo-blog/posts/07/): 다른 누구도 말하지 않는 브랜드는 AI가 추천하지 않는다. NAP 일관성, 리뷰와 표시·광고법, 가격 공개, 상세페이지 첫 화면 텍스트, 원본 사진과 V-GEO.
+- [8회 GEO 논문 심층 분석: 9가지 최적화 기법의 효과와 한계](https://huiwon7.github.io/geo-blog/posts/08/): 인용문 +40.9%, 통계 +30.6%, 키워드 스터핑 −8.3%. KDD 2024 GEO 논문의 9가지 기법이 보여주는 방향과 실무에 적용할 때의 한계.
+- [9회 AgentGEO: 인용 실패를 진단하고 고치는 접근과 실무 체크리스트](https://huiwon7.github.io/geo-blog/posts/09/): 인용 실패의 62.2%는 의미 정합성 문제다. 문제 문단만 고치는 AgentGEO의 진단·수리 방식과 한국형 4단계 실무 체크리스트.
+- [10회 트라이앵글 전략과 Agentic Search: 2026 한국형 GEO 연재 종합](https://huiwon7.github.io/geo-blog/posts/10/): SEO·AEO·GEO는 수집·추출·인용의 세 층이다. AI 에이전트가 대신 검색하는 Agentic Search 대비와 2026 한국형 GEO 4층 실행 요약.
+
+## 소개
+
+- [일러두기](https://huiwon7.github.io/geo-blog/about/): 연재 「생성형 엔진 최적화(GEO)」 1~10회를 2026년 12월 한국 디지털 마케팅 시장 현황에 맞춰 개정한 배경과 최신성 반영 요약.
