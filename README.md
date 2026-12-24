@@ -1,7 +1,7 @@
 # 생성형 엔진 최적화(GEO) 연재 블로그
 
 블로그 연재 「생성형 엔진 최적화(GEO)」 1~10회(2026 한국형 개정판)를 차례로 읽는 정적 사이트.
-GitHub Pages로 `docs/`를 배포한다 — <https://huiwon7.github.io/geo-blog/>
+GitHub Pages로 `docs/`를 배포한다 — <https://search4050.com/> (Cloudflare 등록 도메인 → GitHub Pages, `docs/CNAME`)
 
 ## 구조
 

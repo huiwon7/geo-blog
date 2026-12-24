@@ -31,4 +31,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://huiwon7.github.io/geo-blog/sitemap.xml
+Sitemap: https://search4050.com/sitemap.xml

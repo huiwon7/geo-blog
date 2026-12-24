@@ -12,7 +12,8 @@ import html, json, pathlib, re, shutil
 import markdown
 from markdown.extensions.toc import slugify_unicode
 
-SITE_URL = "https://huiwon7.github.io/geo-blog/"
+SITE_URL = "https://search4050.com/"
+CUSTOM_DOMAIN = "search4050.com"   # GitHub Pages 커스텀 도메인 (docs/CNAME)
 SITE_NAME = "생성형 엔진 최적화(GEO) 연재"
 SITE_SUB = "글로벌 학술·실증 데이터와 한국 디지털 마케팅 시장(네이버·구글·AI) 실무 통합본"
 AUTHOR = "송희"
@@ -120,6 +121,7 @@ def build():
     (OUT / "assets").mkdir(parents=True)
     shutil.copy(CSS, OUT / "assets" / "style.css")
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
+    (OUT / "CNAME").write_text(CUSTOM_DOMAIN + "\n", encoding="utf-8")
 
     posts = []
     for p in sorted(SRC.glob("[0-9][0-9].md")):
