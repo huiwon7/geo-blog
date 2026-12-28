@@ -68,7 +68,7 @@ h1{font-size:clamp(30px,4.6vw,48px);line-height:1.12;margin:.2em 0 .4em}
 main article{max-width:760px}
 .narrow{max-width:860px;padding-block:clamp(24px,4vw,48px)}
 .ph{padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:22px}
-.steps{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;margin:10px 0 6px;max-width:420px}
+.steps{display:grid;grid-template-columns:repeat(var(--n,10),minmax(0,1fr));gap:4px;margin:10px 0 6px;max-width:420px}
 .steps i{height:6px;background:var(--line);border-radius:1px}
 .steps i.on{background:var(--ink)}
 .steps i.on:last-of-type,.steps i.on:has(+ i:not(.on)){background:var(--y)}
@@ -111,3 +111,18 @@ main article{max-width:760px}
 .foot{border-top:1px solid var(--line);padding-block:24px 40px;font-size:14px;color:var(--mute)}
 .foot p{margin:4px 0}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+/* 연재 2종 */
+.cards{display:grid;gap:14px}
+.card{display:grid;gap:6px;padding:clamp(18px,2.4vw,26px);border-radius:4px;text-decoration:none;background:var(--y);color:var(--on-y)}
+.card.alt{background:transparent;color:inherit;border:1px solid color-mix(in srgb,currentColor 35%,transparent)}
+.card small{font-size:13px;opacity:.75}
+.card b{font-size:clamp(19px,2vw,23px);line-height:1.3}
+.card span{font-size:15px;line-height:1.55;opacity:.85}
+.card:hover b{text-decoration:underline;text-underline-offset:4px}
+.note div p{margin:0;font-size:15px;line-height:1.7}
+.grp{display:flex;align-items:baseline;gap:10px;font-size:clamp(18px,2vw,21px);margin:clamp(28px,4vw,40px) 0 4px}
+.grp span{font-family:serif;font-size:1.5em;line-height:1}
+.grp small{font-size:14px;font-weight:600;color:var(--mute)}
+.ep em{font-style:normal;font-family:"Pretendard Variable",sans-serif;font-size:clamp(16px,2vw,20px);letter-spacing:0;color:var(--mute)}
+section .meta a{color:var(--ink)}
